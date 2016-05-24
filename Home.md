@@ -1,6 +1,6 @@
-# A Simplified, All-in-one BadUSB make tool
-How to use it?
-***
+# A Simplified, All-in-one BadUSB making tool
+## How to use it?
+
 
 1. Download the tool [here](https://github.com/soomeone/PsychsonMaker/raw/master/PsychsonMaker.zip)
 2. Unzip the content somewhere
