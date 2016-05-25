@@ -9,7 +9,7 @@
 
 **... More is coming soon ...**
 
-Copyright notes
+## Copyright notes
 These tools are integrated in this programm:
 Psychson by brandonlw ([github page](https://github.com/brandonlw/Psychson))
 Duckencode by hak5darren([github page](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Downloads))
