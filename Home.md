@@ -13,5 +13,5 @@
 These tools are integrated in this programm:
 * Psychson by brandonlw ([github page](https://github.com/brandonlw/Psychson))
 * Duckencode by hak5darren([github page](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Downloads))
-* SDCC ([sourceforge](http://sdcc.sourceforge.net/)
+* SDCC ([sourceforge](http://sdcc.sourceforge.net/))
 * Firmware (by a russian page, I dont remember)
