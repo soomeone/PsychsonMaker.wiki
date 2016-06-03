@@ -13,6 +13,8 @@
 
 So actually I don't really know how to name this project. I named it PsychsonMaker because the Flash utility this tool is using is named Psychson. But any other suggestions are welcome :)
 
+If you find any errors in the Github config, please notify me in the issues. This is my first Github project and I don't know yet how to create a project the right way.
+
 And last: I'm not an english prof. I can't either write good in english, nor form correct sentences. So please dont expect a perfect description, wiki or documentation.
 
 
