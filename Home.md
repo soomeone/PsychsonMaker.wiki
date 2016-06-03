@@ -12,6 +12,10 @@
 
 **... More is coming soon ...**
 
+So actually I don't really know how to name this project. I named it PsychsonMaker because the Flash utility this tool is using is named Psychson. But any other suggestions are welcome :)
+
+And last: I'm not an english prof. I can't either write good in english, nor form correct sentences. So please dont expect a perfect description, wiki or documentation.
+
 
 ## Copyright notes
 These tools are integrated in this programm:
