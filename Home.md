@@ -8,6 +8,9 @@
 3. Start PsychsonMaker.exe
 4. Follow the instructions
 
+### Warning
+The restore function currently is not working, so flash you USB drive ONLY if you know, how to undo it.
+
 
 **... More is coming soon ...**
 
